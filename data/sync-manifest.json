@@ -1,13 +1,13 @@
 {
   "source": "https://api.github.com/users/alalagong/starred",
   "username": "alalagong",
-  "collected_at": "2026-11-30T11:30:56Z",
+  "collected_at": "2026-12-07T11:29:07Z",
   "row_count": 740,
-  "snapshot_file": "data/history/stars-2026-11-30T11-30-56Z.json",
+  "snapshot_file": "data/history/stars-2026-12-07T11-29-07Z.json",
   "change_summary": {
-    "added": 2,
+    "added": 0,
     "removed": 0,
-    "changed": 353,
-    "unchanged": 385
+    "changed": 372,
+    "unchanged": 368
   }
 }
